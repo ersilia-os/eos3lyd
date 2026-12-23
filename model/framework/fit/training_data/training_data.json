@@ -40,15 +40,15 @@
       "n_excluded": 0,
       "n_dropped": 0,
       "n_unparseable_smiles": 0,
-      "source": "https://static-content.springer.com/esm/art%3A10.1038%2Fs44259-024-00023-w/MediaObjects/44259_2024_23_MOESM2_ESM.xlsx",
-      "source_key": "sheets evaders and substrates, column Class",
+      "source": "https://github.com/ersilia-os/eos3lyd/blob/3ff3bf7c752d2d57342e06753850357203d6854b/model/framework/fit/data/gurvic_efflux_evader_standard.csv",
+      "source_key": "columns st_smiles and efflux_evader",
       "dataset_url": "https://doi.org/10.1038/s44259-024-00023-w",
       "data_license": "CC-BY-4.0",
       "data_license_source": "https://doi.org/10.1038/s44259-024-00023-w",
       "data_license_basis": "paper-license",
       "confidence": "high",
       "evidence": "Compounds and classes match Supplementary Dataset 1 of the paper; fit/src/data_analysis.py for the standardisation; fit/src/01_fit_oof.py for the fit on all rows.",
-      "note": "The authors also removed 14 evaders and 206 substrates because of outer membrane permeability. Published SMILES are in the source and in fit/data/gurvic_efflux_evader.csv. After standardisation, 11 rows repeat an earlier SMILES. Seven iridium complexes lost the metal and became the same structure, 5 labelled 1 and 2 labelled 0."
+      "note": "The authors also removed 14 evaders and 206 substrates because of outer membrane permeability. Published SMILES are in Supplementary Dataset 1 of the paper and in fit/data/gurvic_efflux_evader.csv. After standardisation, 11 rows repeat an earlier SMILES. Seven iridium complexes lost the metal and became the same structure, 5 labelled 1 and 2 labelled 0."
     }
   ]
 }
